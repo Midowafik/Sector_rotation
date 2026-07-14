@@ -1,0 +1,35 @@
+LEVEL 1
+لغة السوق
+
+LEVEL 2
+الإحصاء
+
+LEVEL 3
+العلاقات بين القطاعات
+
+LEVEL 4
+الاقتصاد الكلي
+
+LEVEL 5
+الأزمات
+
+LEVEL 6
+النماذج الرياضية
+
+LEVEL 7
+الأنظمة المعقدة
+
+LEVEL 8
+Machine Learning
+
+LEVEL 9
+Network Science
+
+LEVEL 10
+Hypothesis Testing
+
+LEVEL 11
+Paper Writing
+
+LEVEL 12
+نظرية انتقال رأس المال
